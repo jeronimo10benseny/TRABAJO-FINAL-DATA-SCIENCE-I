@@ -1,0 +1,23 @@
+# Proyecto Final - Data Science I
+# Python 3.13.8
+
+# Analisis y manipulacion de datos
+numpy==2.5.5
+pandas==3.1.2
+
+# Visualizacion
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Machine Learning
+scikit-learn==1.10.0
+
+# Analisis geoespacial
+shapely==2.2.0
+
+# Lectura de documentos PDF
+pdfplumber
+
+# Entorno Jupyter
+ipykernel
+notebook
